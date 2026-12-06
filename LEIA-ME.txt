@@ -1,0 +1,5 @@
+MAX REFRIGERAÇÃO – ORÇAMENTOS | PWA v1
+
+Publicação: mantenha os arquivos na raiz, importe este repositório na Vercel como Other, sem comando de build e sem pasta de saída adicional. Use HTTPS e confira as condições do plano para uso comercial.
+Android: Chrome > Instalar app. iPhone: Safari > Compartilhar > Adicionar à Tela de Início.
+O PDF é gerado localmente. Sem login, banco de dados ou histórico. Os campos não são guardados depois de fechar/recarregar. Compartilhamento de arquivos depende do navegador.
